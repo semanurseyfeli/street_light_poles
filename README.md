@@ -29,7 +29,7 @@ The original aerial images are not included in this repository. This repository 
 
 Users of the datasets, annotations, and other resources provided in this repository are kindly requested to cite the following publication:
 
-Seyfeli, S., & Ok, A. O. (2026). 3D Reconstruction of Street Light Poles from Single Nadir-Viewing Aerial Imagery and Digital Terrain Model. *Remote Sensing* (under review).
+Seyfeli, S., & Ok, A. O. (2026). 3D Reconstruction of Street Light Poles from Single Nadir-Viewing Aerial Imagery and Digital Terrain Model. *Remote Sensing* (accepted).
 
 Please also acknowledge the benchmark data providers as required by the dataset terms of use.
 
